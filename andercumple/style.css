@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  color: white;
+}
+
+#gameContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#timerDisplay {
+  font-size: 18px;
+}
+
+#canvasWrapper {
+  position: relative;
+}
+
+#gameCanvas {
+  background-image: url("fondo.png");
+  background-size: cover;
+  background-position: center;
+  border: 4px solid white;
+  display: block;
+}
+
+#winScreen,
+#loseScreen {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  border: 4px solid white;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#winScreen.show,
+#loseScreen.show {
+  display: flex;
+}
+
+#winScreen h1,
+#loseScreen h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+#retryBtn {
+  margin-top: 16px;
+  padding: 8px 20px;
+  font-size: 16px;
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#retryBtn:hover {
+  background-color: #ccc;
+}
